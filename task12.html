@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Marks Average</title>
+</head>
+<body>
+<button><a href="index.html">back</a></button>
+    <button onclick="calculateAverage()">Show Average</button>
+
+    <h3 id="result"></h3>
+
+    <script>
+        let marks = [80, 70, 90, 60, 100];
+
+        function calculateAverage() {
+
+            let result = document.getElementById("result");
+            let total = 0;
+
+            for (let i = 0; i < marks.length; i++) {
+                total = total + marks[i];
+            }
+
+            let average = total / marks.length;
+
+            result.innerHTML = "Average Marks: " + average;
+
+        }
+    </script>
+
+</body>
+</html>

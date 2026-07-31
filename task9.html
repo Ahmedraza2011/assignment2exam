@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Remove Last Fruit</title>
+</head>
+<body>
+<button><a href="index.html">back</a></button>
+    <button onclick="removeFruit()">Remove Last Fruit</button>
+
+    <h3 id="result"></h3>
+
+    <script>
+        let fruits = ["Apple", "Mango", "Banana", "Orange"];
+
+        function removeFruit() {
+
+            let result = document.getElementById("result");
+
+            fruits.pop();
+
+            result.innerHTML = fruits;
+
+        }
+    </script>
+
+</body>
+</html>

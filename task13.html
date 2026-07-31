@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Duplicate Values</title>
+</head>
+<body>
+<button><a href="index.html">back</a></button>
+    <button onclick="showDuplicate()">Show Duplicate</button>
+
+    <h3 id="result"></h3>
+
+    <script>
+        let numbers = [10, 20, 30, 20, 40, 10, 50];
+
+        function showDuplicate() {
+
+            let result = document.getElementById("result");
+            let duplicate = "";
+
+            for (let i = 0; i < numbers.length; i++) {
+
+                for (let j = i + 1; j < numbers.length; j++) {
+
+                    if (numbers[i] == numbers[j]) {
+                        duplicate += numbers[i] + "<br>";
+                    }
+
+                }
+
+            }
+
+            result.innerHTML = "Duplicate Values:<br>" + duplicate;
+
+        }
+    </script>
+
+</body>
+</html>

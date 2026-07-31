@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Add Fruit</title>
+</head>
+<body>
+<button><a href="index.html">back</a></button>
+    <input type="text" id="fruit" placeholder="Enter Fruit">
+    <button onclick="addFruit()">Add Fruit</button>
+
+    <h3 id="result"></h3>
+
+    <script>
+        let fruits = ["Apple", "Mango", "Banana"];
+
+        function addFruit() {
+
+            let fruit = document.getElementById("fruit");
+            let result = document.getElementById("result");
+
+            fruits.push(fruit.value);
+
+            result.innerHTML = fruits;
+
+        }
+    </script>
+
+</body>
+</html>

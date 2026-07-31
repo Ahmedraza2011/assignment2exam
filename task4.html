@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Password Check</title>
+</head>
+<body>
+<button><a href="index.html">back</a></button>
+    <input type="password" id="password" placeholder="Enter Password">
+    <button onclick="checkPassword()">Login</button>
+
+    <h3 id="result"></h3>
+
+    <script>
+        function checkPassword() {
+
+            let password = document.getElementById("password");
+            let result = document.getElementById("result");
+
+            if (password.value == "12345") {
+                result.innerHTML = "Login Successful";
+            } else {
+                result.innerHTML = "Invalid Password";
+            }
+
+        }
+    </script>
+
+</body>
+</html>

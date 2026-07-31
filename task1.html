@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Largest Number</title>
+</head>
+<body>
+<button><a href="index.html">Back</a></button><br><br>
+<button onclick="largestNumber()">Show Largest Number</button>
+
+<h3 id="result"></h3>
+
+<script>
+    let arr = [10, 25, 8, 45, 60, 12, 30, 50];
+
+    function largestNumber() {
+
+        let largest = arr[0];
+
+        for (let i = 1; i < arr.length; i++) {
+            if (arr[i] > largest) {
+                largest = arr[i];
+            }
+        }
+
+        let output = document.getElementById("result");
+        output.innerHTML = "Largest Number = " + largest;
+    }
+</script>
+
+</body>
+</html>

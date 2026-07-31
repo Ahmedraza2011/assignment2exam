@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Temperature Check</title>
+</head>
+<body>
+<button><a href="index.html">back</a></button>
+    <input type="number" id="temperature" placeholder="Enter Temperature">
+    <button onclick="checkTemperature()">Check</button>
+
+    <h3 id="result"></h3>
+
+    <script>
+        function checkTemperature() {
+
+            let temperature = document.getElementById("temperature");
+            let result = document.getElementById("result");
+
+            if (temperature.value < 20) {
+                result.innerHTML = "Cold";
+            } 
+            else if (temperature.value >= 20 && temperature.value <= 30) {
+                result.innerHTML = "Normal";
+            } 
+            else {
+                result.innerHTML = "Hot";
+            }
+
+        }
+    </script>
+
+</body>
+</html>

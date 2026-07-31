@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Students Count</title>
+</head>
+<body>
+<button><a href="index.html">back</a></button>
+    <button onclick="showCount()">Show Students Count</button>
+
+    <h3 id="result"></h3>
+
+    <script>
+        let students = ["Ali", "Ahmed", "Sara", "Zain", "Ayesha"];
+
+        function showCount() {
+
+            let result = document.getElementById("result");
+
+            result.innerHTML = "Total Students: " + students.length;
+
+        }
+    </script>
+
+</body>
+</html>

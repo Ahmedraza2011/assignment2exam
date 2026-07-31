@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Vowel or Consonant</title>
+</head>
+<body>
+<button><a href="index.html">back</a></button>
+    <input type="text" id="letter" maxlength="1" placeholder="Enter a letter">
+    <button onclick="checkLetter()">Check</button>
+
+    <h3 id="result"></h3>
+
+    <script>
+        function checkLetter() {
+
+            let input = document.getElementById("letter");
+            let result = document.getElementById("result");
+
+            if (
+                input.value == "a" ||
+                input.value == "e" ||
+                input.value == "i" ||
+                input.value == "o" ||
+                input.value == "u" ||
+                input.value == "A" ||
+                input.value == "E" ||
+                input.value == "I" ||
+                input.value == "O" ||
+                input.value == "U"
+            ) {
+                result.innerHTML = "Vowel";
+            } else {
+                result.innerHTML = "Consonant";
+            }
+
+        }
+    </script>
+
+</body>
+</html>

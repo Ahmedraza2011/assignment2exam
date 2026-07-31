@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Count Characters</title>
+</head>
+<body>
+<button><a href="index.html">back</a></button>
+    <input type="text" id="word" placeholder="Enter Word">
+    <button onclick="countCharacters()">Count</button>
+
+    <h3 id="result"></h3>
+
+    <script>
+        function countCharacters() {
+
+            let word = document.getElementById("word");
+            let result = document.getElementById("result");
+
+            result.innerHTML = "Total Characters: " + word.value.length;
+
+        }
+    </script>
+
+</body>
+</html>
